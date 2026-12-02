@@ -1,0 +1,47 @@
+# --- Компилирани файлове (C) ---
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.pdb
+*.ilk
+*.dSYM/
+a.out
+
+# Файлове на компилатора и дебъгера
+*.d
+*.gch
+*.pch
+*.su
+*.stackdump
+core
+vgcore.*
+
+# Папки за build
+build/
+bin/
+obj/
+out/
+
+# --- VS Code ---
+# Пазим споделените настройки (tasks.json, launch.json и т.н.),
+# игнорираме локалните и генерираните файлове.
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/c_cpp_properties.json
+.vscode/ipch/
+*.code-workspace
+.history/
+
+# --- Операционна система ---
+Thumbs.db
+desktop.ini
+.DS_Store
